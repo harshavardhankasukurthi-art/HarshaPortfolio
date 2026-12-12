@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*
+*.pem
+*.key
+*.pfx
+*.tmp
+.vercel/
+.DS_Store
+*.log

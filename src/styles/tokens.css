@@ -1,0 +1,40 @@
+:root {
+  /* Core Surfaces */
+  --bg-obsidian: #050509;
+  --bg-void: #0a0912;
+  --bg-elevated: rgba(18, 15, 30, 0.72);
+  --bg-card-hover: rgba(26, 20, 44, 0.86);
+
+  /* Text Hierarchy */
+  --text-primary: #f5f3ff;
+  --text-secondary: #b9b1d4;
+  --text-muted: #7d749c;
+
+  /* Neon Purple & Violet Accents */
+  --neon-purple: #a855f7;
+  --neon-violet: #7c3aed;
+  --neon-lilac: #d8b4fe;
+  --neon-magenta: #c026d3;
+
+  /* Borders & Glows */
+  --border-subtle: rgba(168, 85, 247, 0.2);
+  --border-strong: rgba(192, 132, 252, 0.55);
+  --glow-sm: 0 0 14px rgba(168, 85, 247, 0.28);
+  --glow-md: 0 0 28px rgba(168, 85, 247, 0.35);
+  --glow-lg: 0 0 52px rgba(124, 58, 237, 0.42);
+
+  /* Typography */
+  --font-display: 'Orbitron', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Layout */
+  --container-max: 1180px;
+  --nav-height: 76px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+
+  /* Transitions */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
